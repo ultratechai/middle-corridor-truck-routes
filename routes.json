@@ -108,8 +108,8 @@
       "border_points": "Red Bridge, AZ–GE; Sarpi – Sarp, GE–TR",
       "transit_days_min": 5,
       "transit_days_max": 8,
-      "price_eur_min": 2100,
-      "price_eur_max": 4500,
+      "price_eur_min": 1200,
+      "price_eur_max": 1700,
       "vehicle": "tent truck, full load 20 t",
       "url": "https://loadexport.com/routes/baku-istanbul"
     },
@@ -126,8 +126,8 @@
       "border_points": "Sarp – Sarpi, TR–GE; Red Bridge, GE–AZ",
       "transit_days_min": 5,
       "transit_days_max": 8,
-      "price_eur_min": 2100,
-      "price_eur_max": 4500,
+      "price_eur_min": 3000,
+      "price_eur_max": 3850,
       "vehicle": "tent truck, full load 20 t",
       "url": "https://loadexport.com/routes/istanbul-baku"
     },
@@ -144,8 +144,8 @@
       "border_points": "Red Bridge, AZ–GE; Vale – Türkgözü or Sarpi – Sarp, GE–TR",
       "transit_days_min": 4,
       "transit_days_max": 7,
-      "price_eur_min": 1700,
-      "price_eur_max": 3700,
+      "price_eur_min": 980,
+      "price_eur_max": 1400,
       "vehicle": "tent truck, full load 20 t",
       "url": "https://loadexport.com/routes/baku-mersin"
     },
@@ -162,8 +162,8 @@
       "border_points": "Türkgözü – Vale or Sarp – Sarpi, TR–GE; Red Bridge, GE–AZ",
       "transit_days_min": 4,
       "transit_days_max": 7,
-      "price_eur_min": 1700,
-      "price_eur_max": 3700,
+      "price_eur_min": 3000,
+      "price_eur_max": 3650,
       "vehicle": "tent truck, full load 20 t",
       "url": "https://loadexport.com/routes/mersin-baku"
     },
