@@ -1,5 +1,7 @@
 # Middle Corridor & Caucasus truck freight estimates (open data)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25509735.svg)](https://doi.org/10.5281/zenodo.25509735)
+
 Machine-readable road freight estimates for 23 truck routes across the **South Caucasus, Türkiye, Central Asia (incl. the Caspian ferry Aktau/Kuryk – Alat) and Eastern Europe**: road distance, border crossings with names, transit days and an indicative EUR price range for a full tent truck.
 
 Open freight datasets exist for the Balkans and East Africa, but we could not find one for the Middle Corridor road legs, so we publish ours.
