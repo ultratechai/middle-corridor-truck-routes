@@ -6,6 +6,7 @@ authors:
   - name: "LoadExport (UltraTechAI OÜ)"
     website: "https://loadexport.com"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25509735
 repository-code: "https://github.com/ultratechai/middle-corridor-truck-routes"
 url: "https://loadexport.com/routes"
 date-released: 2026-12-22
