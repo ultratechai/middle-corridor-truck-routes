@@ -33,6 +33,11 @@
       "url": "https://en.wikivoyage.org/wiki/Ferries_in_the_Caspian_Sea",
       "date": "read 2026-12-15",
       "used_for": "ferry_fee"
+    },
+    {
+      "name": "China→Kazakhstan truck rates (chenxincargo.com, cisgate.com, ctt-express.com/VIPUTRANS)",
+      "url": "https://chenxincargo.com/blog/blog-kazakhstan-rail-vs-truck.html",
+      "read": "2026-12-22"
     }
   ],
   "routes": [
@@ -449,6 +454,42 @@
       "price_eur_max": 1800,
       "vehicle": "tent truck, full load 20 t",
       "url": "https://loadexport.com/routes/warsaw-berlin"
+    },
+    {
+      "slug": "urumqi-almaty",
+      "from": "Ürümqi",
+      "from_country": "CN",
+      "to": "Almaty",
+      "to_country": "KZ",
+      "road_km": 1070,
+      "sea_km": 0,
+      "caspian_ferry": false,
+      "border_crossings": 1,
+      "border_points": "Khorgos (Horgos – Nurkent), CN–KZ",
+      "transit_days_min": 3,
+      "transit_days_max": 4,
+      "price_eur_min": 1050,
+      "price_eur_max": 2100,
+      "vehicle": "tent truck, full load 20 t",
+      "url": "https://loadexport.com/routes/urumqi-almaty"
+    },
+    {
+      "slug": "urumqi-baku",
+      "from": "Ürümqi",
+      "from_country": "CN",
+      "to": "Baku",
+      "to_country": "AZ",
+      "road_km": 3590,
+      "sea_km": 425,
+      "caspian_ferry": true,
+      "border_crossings": 2,
+      "border_points": "Khorgos (Horgos – Nurkent), CN–KZ; Port of Kuryk – Port of Baku (Alat), KZ–AZ, by ferry",
+      "transit_days_min": 9,
+      "transit_days_max": 16,
+      "price_eur_min": 4450,
+      "price_eur_max": 8750,
+      "vehicle": "tent truck, full load 20 t",
+      "url": "https://loadexport.com/routes/urumqi-baku"
     }
   ]
 }
