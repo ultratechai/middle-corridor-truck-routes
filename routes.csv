@@ -2,10 +2,10 @@ slug,from,from_country,to,to_country,road_km,sea_km,caspian_ferry,border_crossin
 baku-tbilisi,Baku,AZ,Tbilisi,GE,586,0,false,1,"Red Bridge (Qırmızı Körpü – Tsiteli Khidi), AZ–GE",2,3,690,1550,"tent truck, full load 20 t",https://loadexport.com/routes/baku-tbilisi
 tbilisi-baku,Tbilisi,GE,Baku,AZ,586,0,false,1,"Red Bridge (Tsiteli Khidi – Qırmızı Körpü), GE–AZ",2,3,690,1550,"tent truck, full load 20 t",https://loadexport.com/routes/tbilisi-baku
 baku-ganja,Baku,AZ,Ganja,AZ,352,0,false,0,,1,2,450,950,"tent truck, full load 20 t",https://loadexport.com/routes/baku-ganja
-baku-istanbul,Baku,AZ,Istanbul,TR,2206,0,false,2,"Red Bridge, AZ–GE; Sarpi – Sarp, GE–TR",5,8,2100,4500,"tent truck, full load 20 t",https://loadexport.com/routes/baku-istanbul
-istanbul-baku,Istanbul,TR,Baku,AZ,2206,0,false,2,"Sarp – Sarpi, TR–GE; Red Bridge, GE–AZ",5,8,2100,4500,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-baku
-baku-mersin,Baku,AZ,Mersin,TR,1738,0,false,2,"Red Bridge, AZ–GE; Vale – Türkgözü or Sarpi – Sarp, GE–TR",4,7,1700,3700,"tent truck, full load 20 t",https://loadexport.com/routes/baku-mersin
-mersin-baku,Mersin,TR,Baku,AZ,1738,0,false,2,"Türkgözü – Vale or Sarp – Sarpi, TR–GE; Red Bridge, GE–AZ",4,7,1700,3700,"tent truck, full load 20 t",https://loadexport.com/routes/mersin-baku
+baku-istanbul,Baku,AZ,Istanbul,TR,2206,0,false,2,"Red Bridge, AZ–GE; Sarpi – Sarp, GE–TR",5,8,1200,1700,"tent truck, full load 20 t",https://loadexport.com/routes/baku-istanbul
+istanbul-baku,Istanbul,TR,Baku,AZ,2206,0,false,2,"Sarp – Sarpi, TR–GE; Red Bridge, GE–AZ",5,8,3000,3850,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-baku
+baku-mersin,Baku,AZ,Mersin,TR,1738,0,false,2,"Red Bridge, AZ–GE; Vale – Türkgözü or Sarpi – Sarp, GE–TR",4,7,980,1400,"tent truck, full load 20 t",https://loadexport.com/routes/baku-mersin
+mersin-baku,Mersin,TR,Baku,AZ,1738,0,false,2,"Türkgözü – Vale or Sarp – Sarpi, TR–GE; Red Bridge, GE–AZ",4,7,3000,3650,"tent truck, full load 20 t",https://loadexport.com/routes/mersin-baku
 tbilisi-istanbul,Tbilisi,GE,Istanbul,TR,1624,0,false,1,"Sarpi – Sarp, GE–TR",3,5,1550,3300,"tent truck, full load 20 t",https://loadexport.com/routes/tbilisi-istanbul
 istanbul-tbilisi,Istanbul,TR,Tbilisi,GE,1624,0,false,1,"Sarp – Sarpi, TR–GE",3,5,1550,3300,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-tbilisi
 tbilisi-mersin,Tbilisi,GE,Mersin,TR,1414,0,false,1,"Vale – Türkgözü or Sarpi – Sarp, GE–TR",3,5,1400,2950,"tent truck, full load 20 t",https://loadexport.com/routes/tbilisi-mersin
