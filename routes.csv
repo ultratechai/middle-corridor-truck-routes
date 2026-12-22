@@ -13,9 +13,9 @@ poti-baku,Poti,GE,Baku,AZ,871,0,false,1,"Red Bridge, GE–AZ",2,4,930,2050,"tent
 aktau-baku,Aktau,KZ,Baku,AZ,160,425,true,1,"Port of Kuryk/Aktau – Port of Baku (Alat), KZ–AZ, by ferry",3,7,1550,3000,"tent truck, full load 20 t",https://loadexport.com/routes/aktau-baku
 baku-aktau,Baku,AZ,Aktau,KZ,160,425,true,1,"Port of Baku (Alat) – Port of Kuryk/Aktau, AZ–KZ, by ferry",3,7,1550,3000,"tent truck, full load 20 t",https://loadexport.com/routes/baku-aktau
 almaty-baku,Almaty,KZ,Baku,AZ,2564,425,true,1,"Port of Kuryk – Port of Baku (Alat), KZ–AZ, by ferry",7,12,3550,7100,"tent truck, full load 20 t",https://loadexport.com/routes/almaty-baku
-tashkent-baku,Tashkent,UZ,Baku,AZ,1856,425,true,2,"Zhibek Zholy (Gisht Kuprik), UZ–KZ; Port of Kuryk – Port of Baku (Alat), KZ–AZ, by ferry",6,12,3000,6100,"tent truck, full load 20 t",https://loadexport.com/routes/tashkent-baku
-tashkent-almaty,Tashkent,UZ,Almaty,KZ,818,0,false,1,"Zhibek Zholy (Gisht Kuprik), UZ–KZ",2,4,890,1950,"tent truck, full load 20 t",https://loadexport.com/routes/tashkent-almaty
-almaty-tashkent,Almaty,KZ,Tashkent,UZ,818,0,false,1,"Zhibek Zholy (Gisht Kuprik), KZ–UZ",2,4,890,1950,"tent truck, full load 20 t",https://loadexport.com/routes/almaty-tashkent
+tashkent-baku,Tashkent,UZ,Baku,AZ,1856,425,true,2,"Yallama – Konysbayev (truck crossing), UZ–KZ; Port of Kuryk – Port of Baku (Alat), KZ–AZ, by ferry",6,12,3000,6100,"tent truck, full load 20 t",https://loadexport.com/routes/tashkent-baku
+tashkent-almaty,Tashkent,UZ,Almaty,KZ,818,0,false,1,"Yallama – Konysbayev (truck crossing), UZ–KZ",2,4,890,1950,"tent truck, full load 20 t",https://loadexport.com/routes/tashkent-almaty
+almaty-tashkent,Almaty,KZ,Tashkent,UZ,818,0,false,1,"Konysbayev – Yallama (truck crossing), KZ–UZ",2,4,890,1950,"tent truck, full load 20 t",https://loadexport.com/routes/almaty-tashkent
 istanbul-sofia,Istanbul,TR,Sofia,BG,612,0,false,1,"Kapıkule – Kapitan Andreevo, TR–BG (EU external border)",2,3,850,1750,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-sofia
 istanbul-bucharest,Istanbul,TR,Bucharest,RO,543,0,false,1,"Kapıkule – Kapitan Andreevo, TR–BG (EU external border)",2,3,770,1650,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-bucharest
 chisinau-bucharest,Chisinau,MD,Bucharest,RO,436,0,false,1,"Leuseni – Albița, MD–RO (EU external border)",2,3,660,1400,"tent truck, full load 20 t",https://loadexport.com/routes/chisinau-bucharest
