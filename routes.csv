@@ -22,3 +22,5 @@ chisinau-bucharest,Chisinau,MD,Bucharest,RO,436,0,false,1,"Leuseni – Albița, 
 tallinn-riga,Tallinn,EE,Riga,LV,341,0,false,0,,1,2,590,1150,"tent truck, full load 20 t",https://loadexport.com/routes/tallinn-riga
 riga-warsaw,Riga,LV,Warsaw,PL,684,0,false,0,,1,2,1050,1900,"tent truck, full load 20 t",https://loadexport.com/routes/riga-warsaw
 warsaw-berlin,Warsaw,PL,Berlin,DE,630,0,false,0,,1,2,970,1800,"tent truck, full load 20 t",https://loadexport.com/routes/warsaw-berlin
+urumqi-almaty,Ürümqi,CN,Almaty,KZ,1070,0,false,1,"Khorgos (Horgos – Nurkent), CN–KZ",3,4,1050,2100,"tent truck, full load 20 t",https://loadexport.com/routes/urumqi-almaty
+urumqi-baku,Ürümqi,CN,Baku,AZ,3590,425,true,2,"Khorgos (Horgos – Nurkent), CN–KZ; Port of Kuryk – Port of Baku (Alat), KZ–AZ, by ferry",9,16,4450,8750,"tent truck, full load 20 t",https://loadexport.com/routes/urumqi-baku
