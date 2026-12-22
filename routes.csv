@@ -1,26 +1,26 @@
 slug,from,from_country,to,to_country,road_km,sea_km,caspian_ferry,border_crossings,border_points,transit_days_min,transit_days_max,price_eur_min,price_eur_max,vehicle,url
-baku-tbilisi,Baku,AZ,Tbilisi,GE,547,0,false,1,"Red Bridge (Qırmızı Körpü – Tsiteli Khidi), AZ–GE",2,3,650,1500,"tent truck, full load 20 t",https://loadexport.com/routes/baku-tbilisi
-tbilisi-baku,Tbilisi,GE,Baku,AZ,547,0,false,1,"Red Bridge (Tsiteli Khidi – Qırmızı Körpü), GE–AZ",2,3,650,1500,"tent truck, full load 20 t",https://loadexport.com/routes/tbilisi-baku
-baku-ganja,Baku,AZ,Ganja,AZ,366,0,false,0,,1,2,460,970,"tent truck, full load 20 t",https://loadexport.com/routes/baku-ganja
-baku-istanbul,Baku,AZ,Istanbul,TR,2154,0,false,2,"Red Bridge, AZ–GE; Sarpi – Sarp, GE–TR",5,8,2050,4400,"tent truck, full load 20 t",https://loadexport.com/routes/baku-istanbul
-istanbul-baku,Istanbul,TR,Baku,AZ,2154,0,false,2,"Sarp – Sarpi, TR–GE; Red Bridge, GE–AZ",5,8,2050,4400,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-baku
-baku-mersin,Baku,AZ,Mersin,TR,1686,0,false,2,"Red Bridge, AZ–GE; Vale – Türkgözü or Sarpi – Sarp, GE–TR",4,7,1650,3600,"tent truck, full load 20 t",https://loadexport.com/routes/baku-mersin
-mersin-baku,Mersin,TR,Baku,AZ,1686,0,false,2,"Türkgözü – Vale or Sarp – Sarpi, TR–GE; Red Bridge, GE–AZ",4,7,1650,3600,"tent truck, full load 20 t",https://loadexport.com/routes/mersin-baku
-tbilisi-istanbul,Tbilisi,GE,Istanbul,TR,1619,0,false,1,"Sarpi – Sarp, GE–TR",3,5,1550,3300,"tent truck, full load 20 t",https://loadexport.com/routes/tbilisi-istanbul
-istanbul-tbilisi,Istanbul,TR,Tbilisi,GE,1619,0,false,1,"Sarp – Sarpi, TR–GE",3,5,1550,3300,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-tbilisi
-tbilisi-mersin,Tbilisi,GE,Mersin,TR,1258,0,false,1,"Vale – Türkgözü or Sarpi – Sarp, GE–TR",3,5,1250,2700,"tent truck, full load 20 t",https://loadexport.com/routes/tbilisi-mersin
-poti-baku,Poti,GE,Baku,AZ,871,0,false,1,"Red Bridge, GE–AZ",2,4,930,2050,"tent truck, full load 20 t",https://loadexport.com/routes/poti-baku
-aktau-baku,Aktau,KZ,Baku,AZ,160,425,true,1,"Port of Kuryk/Aktau – Port of Baku (Alat), KZ–AZ, by ferry",3,7,1550,3000,"tent truck, full load 20 t",https://loadexport.com/routes/aktau-baku
-baku-aktau,Baku,AZ,Aktau,KZ,160,425,true,1,"Port of Baku (Alat) – Port of Kuryk/Aktau, AZ–KZ, by ferry",3,7,1550,3000,"tent truck, full load 20 t",https://loadexport.com/routes/baku-aktau
-almaty-baku,Almaty,KZ,Baku,AZ,2564,425,true,1,"Port of Kuryk – Port of Baku (Alat), KZ–AZ, by ferry",7,12,3550,7100,"tent truck, full load 20 t",https://loadexport.com/routes/almaty-baku
-tashkent-baku,Tashkent,UZ,Baku,AZ,1856,425,true,2,"Yallama – Konysbayev (truck crossing), UZ–KZ; Port of Kuryk – Port of Baku (Alat), KZ–AZ, by ferry",6,12,3000,6100,"tent truck, full load 20 t",https://loadexport.com/routes/tashkent-baku
-tashkent-almaty,Tashkent,UZ,Almaty,KZ,818,0,false,1,"Yallama – Konysbayev (truck crossing), UZ–KZ",2,4,890,1950,"tent truck, full load 20 t",https://loadexport.com/routes/tashkent-almaty
-almaty-tashkent,Almaty,KZ,Tashkent,UZ,818,0,false,1,"Konysbayev – Yallama (truck crossing), KZ–UZ",2,4,890,1950,"tent truck, full load 20 t",https://loadexport.com/routes/almaty-tashkent
-istanbul-sofia,Istanbul,TR,Sofia,BG,612,0,false,1,"Kapıkule – Kapitan Andreevo, TR–BG (EU external border)",2,3,850,1750,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-sofia
-istanbul-bucharest,Istanbul,TR,Bucharest,RO,543,0,false,1,"Kapıkule – Kapitan Andreevo, TR–BG (EU external border)",2,3,770,1650,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-bucharest
-chisinau-bucharest,Chisinau,MD,Bucharest,RO,436,0,false,1,"Leuseni – Albița, MD–RO (EU external border)",2,3,660,1400,"tent truck, full load 20 t",https://loadexport.com/routes/chisinau-bucharest
-tallinn-riga,Tallinn,EE,Riga,LV,341,0,false,0,,1,2,590,1150,"tent truck, full load 20 t",https://loadexport.com/routes/tallinn-riga
-riga-warsaw,Riga,LV,Warsaw,PL,684,0,false,0,,1,2,1050,1900,"tent truck, full load 20 t",https://loadexport.com/routes/riga-warsaw
-warsaw-berlin,Warsaw,PL,Berlin,DE,630,0,false,0,,1,2,970,1800,"tent truck, full load 20 t",https://loadexport.com/routes/warsaw-berlin
-urumqi-almaty,Ürümqi,CN,Almaty,KZ,1070,0,false,1,"Khorgos (Horgos – Nurkent), CN–KZ",3,4,1050,2100,"tent truck, full load 20 t",https://loadexport.com/routes/urumqi-almaty
-urumqi-baku,Ürümqi,CN,Baku,AZ,3590,425,true,2,"Khorgos (Horgos – Nurkent), CN–KZ; Port of Kuryk – Port of Baku (Alat), KZ–AZ, by ferry",9,16,4450,8750,"tent truck, full load 20 t",https://loadexport.com/routes/urumqi-baku
+baku-tbilisi,Baku,AZ,Tbilisi,GE,586,0,false,1,"Red Bridge (Qırmızı Körpü – Tsiteli Khidi), AZ–GE",2,3,690,1550,"tent truck, full load 20 t",https://loadexport.com/routes/baku-tbilisi
+tbilisi-baku,Tbilisi,GE,Baku,AZ,586,0,false,1,"Red Bridge (Tsiteli Khidi – Qırmızı Körpü), GE–AZ",2,3,690,1550,"tent truck, full load 20 t",https://loadexport.com/routes/tbilisi-baku
+baku-ganja,Baku,AZ,Ganja,AZ,352,0,false,0,,1,2,450,950,"tent truck, full load 20 t",https://loadexport.com/routes/baku-ganja
+baku-istanbul,Baku,AZ,Istanbul,TR,2206,0,false,2,"Red Bridge, AZ–GE; Sarpi – Sarp, GE–TR",5,8,2100,4500,"tent truck, full load 20 t",https://loadexport.com/routes/baku-istanbul
+istanbul-baku,Istanbul,TR,Baku,AZ,2206,0,false,2,"Sarp – Sarpi, TR–GE; Red Bridge, GE–AZ",5,8,2100,4500,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-baku
+baku-mersin,Baku,AZ,Mersin,TR,1738,0,false,2,"Red Bridge, AZ–GE; Vale – Türkgözü or Sarpi – Sarp, GE–TR",4,7,1700,3700,"tent truck, full load 20 t",https://loadexport.com/routes/baku-mersin
+mersin-baku,Mersin,TR,Baku,AZ,1738,0,false,2,"Türkgözü – Vale or Sarp – Sarpi, TR–GE; Red Bridge, GE–AZ",4,7,1700,3700,"tent truck, full load 20 t",https://loadexport.com/routes/mersin-baku
+tbilisi-istanbul,Tbilisi,GE,Istanbul,TR,1624,0,false,1,"Sarpi – Sarp, GE–TR",3,5,1550,3300,"tent truck, full load 20 t",https://loadexport.com/routes/tbilisi-istanbul
+istanbul-tbilisi,Istanbul,TR,Tbilisi,GE,1624,0,false,1,"Sarp – Sarpi, TR–GE",3,5,1550,3300,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-tbilisi
+tbilisi-mersin,Tbilisi,GE,Mersin,TR,1414,0,false,1,"Vale – Türkgözü or Sarpi – Sarp, GE–TR",3,5,1400,2950,"tent truck, full load 20 t",https://loadexport.com/routes/tbilisi-mersin
+poti-baku,Poti,GE,Baku,AZ,929,0,false,1,"Red Bridge, GE–AZ",2,4,980,2150,"tent truck, full load 20 t",https://loadexport.com/routes/poti-baku
+aktau-baku,Aktau,KZ,Baku,AZ,150,425,true,1,"Port of Kuryk/Aktau – Port of Baku (Alat), KZ–AZ, by ferry",3,7,1500,3000,"tent truck, full load 20 t",https://loadexport.com/routes/aktau-baku
+baku-aktau,Baku,AZ,Aktau,KZ,150,425,true,1,"Port of Baku (Alat) – Port of Kuryk/Aktau, AZ–KZ, by ferry",3,7,1500,3000,"tent truck, full load 20 t",https://loadexport.com/routes/baku-aktau
+almaty-baku,Almaty,KZ,Baku,AZ,2933,425,true,1,"Port of Kuryk – Port of Baku (Alat), KZ–AZ, by ferry",7,13,3900,7750,"tent truck, full load 20 t",https://loadexport.com/routes/almaty-baku
+tashkent-baku,Tashkent,UZ,Baku,AZ,2107,425,true,2,"Yallama – Konysbayev (truck crossing), UZ–KZ; Port of Kuryk – Port of Baku (Alat), KZ–AZ, by ferry",7,13,3200,6550,"tent truck, full load 20 t",https://loadexport.com/routes/tashkent-baku
+tashkent-almaty,Tashkent,UZ,Almaty,KZ,826,0,false,1,"Yallama – Konysbayev (truck crossing), UZ–KZ",2,4,890,1950,"tent truck, full load 20 t",https://loadexport.com/routes/tashkent-almaty
+almaty-tashkent,Almaty,KZ,Tashkent,UZ,826,0,false,1,"Konysbayev – Yallama (truck crossing), KZ–UZ",2,4,890,1950,"tent truck, full load 20 t",https://loadexport.com/routes/almaty-tashkent
+istanbul-sofia,Istanbul,TR,Sofia,BG,548,0,false,1,"Kapıkule – Kapitan Andreevo, TR–BG (EU external border)",2,3,780,1650,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-sofia
+istanbul-bucharest,Istanbul,TR,Bucharest,RO,635,0,false,1,"Kapıkule – Kapitan Andreevo, TR–BG (EU external border)",2,3,870,1800,"tent truck, full load 20 t",https://loadexport.com/routes/istanbul-bucharest
+chisinau-bucharest,Chisinau,MD,Bucharest,RO,451,0,false,1,"Leuseni – Albița, MD–RO (EU external border)",2,3,670,1450,"tent truck, full load 20 t",https://loadexport.com/routes/chisinau-bucharest
+tallinn-riga,Tallinn,EE,Riga,LV,309,0,false,0,,1,2,550,1050,"tent truck, full load 20 t",https://loadexport.com/routes/tallinn-riga
+riga-warsaw,Riga,LV,Warsaw,PL,663,0,false,0,,1,2,1000,1850,"tent truck, full load 20 t",https://loadexport.com/routes/riga-warsaw
+warsaw-berlin,Warsaw,PL,Berlin,DE,571,0,false,0,,1,2,890,1650,"tent truck, full load 20 t",https://loadexport.com/routes/warsaw-berlin
+urumqi-almaty,Ürümqi,CN,Almaty,KZ,988,0,false,1,"Khorgos (Horgos – Nurkent), CN–KZ",2,4,1000,1950,"tent truck, full load 20 t",https://loadexport.com/routes/urumqi-almaty
+urumqi-baku,Ürümqi,CN,Baku,AZ,3920,425,true,2,"Khorgos (Horgos – Nurkent), CN–KZ; Port of Kuryk – Port of Baku (Alat), KZ–AZ, by ferry",9,16,4700,9300,"tent truck, full load 20 t",https://loadexport.com/routes/urumqi-baku
